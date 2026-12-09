@@ -13,3 +13,8 @@ Conseguir o máximo de conhecimento possível além da faculdade e me tornar uma
 * Tenho um gato chamado Dante
 * Minha cor favorita é rosa
 * Amo Harry Potter, Ordem Paranormal e os livros de Sherlock Holmes e Ágatha Christie
+
+## O que estou aprendendo
+- Git e GitHub
+- NumPy e Pandas
+- Manipulação de dados com Python
