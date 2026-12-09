@@ -1,2 +1,2 @@
 # Teste de Conflito
-Linha alterada pela BRANCH B.
+Linha final combinando a BRANCH A e a BRANCH B sem conflitos.
